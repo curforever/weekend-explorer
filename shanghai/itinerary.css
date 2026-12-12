@@ -1,0 +1,56 @@
+/* Shared by the paper dialog in the shadow root and the full place guide. */
+.trip-brief{font:400 14px/1.62 "Microsoft YaHei",system-ui,sans-serif;color:#233f36;margin:14px 0 12px;text-wrap:pretty}
+.trip-brief p,.trip-brief small{padding:0;margin:0}
+.trip-brief .brief-time{font-size:15px}
+.trip-brief small{display:block;color:#5e675a;font-size:13px;line-height:1.55}
+.trip-brief small+p{margin-top:8px}
+.trip-brief .brief-cue{margin:6px 0 0;color:#694514}
+.detail-page .trip-brief{color:var(--ink)}
+.detail-page .trip-brief small{color:var(--muted)}
+details.outing-slip{box-sizing:border-box;display:block;color:#214335;padding:0;margin:14px 0 0;min-width:0;max-width:100%;border:1px solid #cbbb96;border-radius:10px;background:#fffaf0;text-align:left;overflow:hidden}
+details.outing-slip>summary{box-sizing:border-box;display:flex;align-items:center;gap:9px;min-height:49px;padding:9px 15px;color:#1d4437;font:500 14px/1.5 "Microsoft YaHei",system-ui,sans-serif;list-style:none;cursor:pointer;scroll-margin-top:12px}
+details.outing-slip>summary::marker{content:""}
+details.outing-slip>summary::-webkit-details-marker{display:none}
+details.outing-slip>summary::before,details.outing-slip>summary::after{display:none}
+details.outing-slip>summary:focus-visible{outline:2px solid #197466;outline-offset:-4px;border-radius:10px}
+details.outing-slip>summary svg{width:22px;height:22px;flex:none;color:#875921}
+details.outing-slip>summary strong{font-size:15px;white-space:nowrap;font-weight:600}
+details.outing-slip>summary span{color:#655b49;margin-left:auto;font-size:13px}
+details.outing-slip>summary i{width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);flex:none;margin:0 3px}
+details.outing-slip[open]>summary i{transform:translateY(2px) rotate(225deg)}
+.outing-slip .slip-content{display:flex;flex-direction:column;gap:10px;align-items:stretch;padding:14px;border-top:1px dashed #bcab84;background:#fffdf8}
+.outing-slip .slip-image{background:white;text-align:center;line-height:0;margin-inline:auto;width:100%}
+.outing-slip canvas{display:inline-block;max-width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated}
+details.outing-slip .slip-content p{font-size:13px;line-height:1.6;margin:0;padding:0;color:#465b51;text-align:left}
+.outing-slip textarea{box-sizing:border-box;background:#faf7ee;color:#254236;display:block;width:100%;border:1px solid #cfc7b2;min-height:8em;min-width:0;line-height:1.65;padding:10px 12px;border-radius:6px;resize:vertical;overflow-wrap:anywhere;font:400 14px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+.outing-slip .slip-copy{display:flex;justify-content:center;align-items:center;background:#205444;color:#fff8e9;border:0;border-radius:7px;cursor:pointer;font:600 15px/1.5 "Microsoft YaHei",system-ui,sans-serif;min-height:44px;width:100%;padding:9px}
+.outing-slip .slip-status:empty{display:none}
+.outing-slip .slip-copy:focus-visible,.outing-slip textarea:focus-visible{outline:2px solid #a97025;outline-offset:2px}
+.outing-slip+.walk{border-top:none;margin-top:0}
+@media(hover:hover){details.outing-slip>summary:hover{background:#faf1dc;color:#734616}.outing-slip .slip-copy:hover{background:#173e33}}
+@media(max-width:440px){
+  details.outing-slip>summary{gap:6px;padding-inline:10px}
+  details.outing-slip>summary span{font-size:12px}
+  .outing-slip .slip-content{padding:10px}
+  .outing-slip textarea{font-size:16px}
+  .trip .journey{gap:5px;font-size:13px}
+}
+@media(max-width:354px){.trip .journey .track{min-width:3px}.trip .journey{gap:4px;font-size:12px}}
+
+#sheet .import-comparison{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0;line-height:1.5;color:var(--ink);font-variant-numeric:tabular-nums}
+#sheet .import-comparison th,#sheet .import-comparison td{padding:8px 13px;border-bottom:1px solid var(--line);text-align:right}
+#sheet .import-comparison tbody th,#sheet .import-comparison thead th:first-child{text-align:left}
+#sheet .import-comparison tbody th{font-weight:500}
+#sheet .import-comparison thead{background:#f5efde;color:#244338}
+#sheet .import-comparison td:last-child{font-weight:650;color:#225445;background:#f3f5eb}
+#sheet #import-error:empty{display:none}
+#sheet #import-error:not(:empty){height:auto;line-height:1.55;color:#923b25;margin:12px 0}
+#sheet [data-action="apply-import"],#sheet [data-action="cancel-import"]{min-height:46px}
+#sheet .settings-actions input[hidden]{display:none}
+@media(max-width:480px){#sheet .import-comparison th,#sheet .import-comparison td{padding:7px 9px}}
+@media(prefers-color-scheme:dark){
+  .detail-page .trip-brief .brief-cue{color:#f0c992}
+  #sheet .import-comparison thead{background:#354b41;color:#f7eed7}
+  #sheet .import-comparison td:last-child{color:#d7edcd;background:#2d4438}
+  #sheet #import-error:not(:empty),#sheet .form-error,#sheet .danger{color:#ffb498}
+}

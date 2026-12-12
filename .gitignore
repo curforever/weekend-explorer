@@ -1,0 +1,16 @@
+# Keep browser profiles, local notes and exported records outside the site
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+.env
+.env.*
+*.log
+*.bak
+*.local.*
+*.sqlite*
+*.json
+*.csv
+*.zip
+*.7z

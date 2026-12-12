@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b302b"><title>上海出门签 · 上海漫游</title>
+  <meta name="description" content="翻看上海实拍，选个周末去处，留下自己的出门相册。">
+  <script>if(location.protocol!=='file:'){const manifest=document.createElement('link');manifest.rel='manifest';manifest.href='./manifest.webmanifest';document.head.append(manifest)}</script>
+  <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="app.css"><link rel="stylesheet" href="refinement.css"><link rel="stylesheet" href="image-first.css">
+  <link rel="stylesheet" href="web.css">
+  <link rel="stylesheet" href="place.css"><link rel="stylesheet" href="itinerary.css">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="transfer.css">
+<script src="transfer.js"></script>
+</head>
+<body>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></symbol>
+    <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M4 21h16M3 17v-2q0-2 3-2h2c2-2 1-4 .5-6a3.6 3.6 0 1 1 7 0C15 9 14 11 16 13h2q3 0 3 2v2Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4L5 6q-2 .4-2 3v9a2 2 0 0 0 2 2h16V8H4m17 4h-6v4h6"/></symbol>
+    <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="4"/><path d="M5 11h14M9 14.5h.2m5.6 0h.2M8 18l-3 3m11-3 3 3M12 3v8"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z"/></symbol>
+    <symbol id="i-draw" viewBox="0 0 24 24"><rect x="6" y="3" width="14" height="18" rx="3"/><path d="M3 7v11a3 3 0 0 0 3 3M10 8h6M10 12h4M10 16h6"/></symbol>
+    <symbol id="i-mine" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3ZM9 3v15M15 6v15"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 4v5h5M3.5 8a9 9 0 1 1-.5 7M12 7v5l3 2"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></symbol>
+  </defs></svg>
+  <header class="topbar"><a class="brand" href="#draw"><span class="brand-mark">签</span><span>上海出门签</span></a><button class="preview-badge" data-action="settings">设置</button></header>
+<div id="roam" hidden></div>
+<template id="roam-template"><link rel="stylesheet" href="roam.css"><link rel="stylesheet" href="itinerary.css">
+
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol viewBox="0 0 24 24" id="go"><path d="M3 11 21 3 13 21l-2-8zM11 13 21 3"/></symbol>
+<symbol viewBox="0 0 24 24" id="star"><path d="M12 2.5 15 9l7 .8-5 4.8 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-4.8L9 9Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="arrow"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol viewBox="0 0 24 24" id="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol viewBox="0 0 24 24" id="moon"><path d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="close"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="duplicate"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+<symbol viewBox="0 0 24 24" id="done"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol viewBox="0 0 24 24" id="link-out"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol viewBox="0 0 24 24" id="down"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol viewBox="0 0 24 24" id="hint"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+<symbol viewBox="0 0 24 24" id="metro"><rect x="5" y="2" width="14" height="16" rx="4"/><path d="M5 11h14M9 14.5h.2m5.6 0h.2M8 18l-3 3m11-3 3 3M12 2v9"/></symbol>
+<symbol viewBox="0 0 24 24" id="time"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol viewBox="0 0 24 24" id="yuan"><path d="m6 5 6 8 6-8M6 12h12M6 16h12M12 12v9"/></symbol>
+<symbol viewBox="0 0 24 24" id="pin"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol viewBox="0 0 52 46" id="bloom"><path d="M26 41V22M26 30Q9 30 7 22q0 16 19 19 15-1 19-17-14 1-19 11M26 6l-8 9m8-9 8 9M13 10q11 2 13 11 3-9 13-11 0 15-13 15T13 10Z"/></symbol>
+<symbol viewBox="0 0 52 46" id="tree"><path d="M4 41h44M26 41V16m-9 4 9 8 10-10M11 28a8 8 0 0 1 0-15Q12 4 22 7 30-2 36 9q10-1 9 11 7 13-11 13H16Z"/></symbol>
+<symbol viewBox="0 0 52 46" id="bench"><path d="M9 28V11h34v17M10 17h32M10 23h32M5 28h42v5H5ZM13 33l-2 7m28-7 2 7M6 40h40M5 28v-7H2m45 7v-7h3"/></symbol>
+<symbol viewBox="0 0 52 46" id="arch"><path d="M4 40h44M7 40V15L26 5l19 10v25M14 40V28a12 12 0 0 1 24 0v12M4 15h44M4 34h10m24 0h10M24 11h4"/></symbol>
+<symbol viewBox="0 0 52 46" id="wave"><path d="M2 30q6-6 12 0t12 0 12 0 12 0M6 37q5-4 10 0t10 0 10 0 10 0M13 25V16h26v9M8 16q12-2 18-11 5 9 18 11Z"/></symbol>
+<symbol viewBox="0 0 52 46" id="lotus"><path d="M4 35h44M11 40h30M26 32Q6 30 4 14q19 2 22 18 5-17 22-18-3 17-22 18ZM17 17 26 4l9 13M11 14l1-6 10 4m18 2-1-6-10 4"/></symbol>
+<symbol viewBox="0 0 52 46" id="stairs"><path d="M4 40h44M7 40v-8h10v-8h10v-8h10V8h10v32M4 27 33 4M12 21v9m10-17v9m10-17v9"/></symbol>
+<symbol viewBox="0 0 24 24" id="book"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14M16 4.6V11l1.5-1.2L19 11V4.5"/></symbol>
+<symbol viewBox="0 0 24 24" id="search"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol viewBox="0 0 24 24" id="both"><path d="M2 12h20M7 7l-5 5 5 5m10-10 5 5-5 5"/></symbol>
+<symbol viewBox="0 0 52 46" id="museum"><path d="M3 41h46M6 37h40M8 34h36M5 17h42L26 4 5 17ZM9 17v17m5-17v17m8-17v17m8-17v17m8-17v17m5-17v17"/><circle cx="26" cy="11.5" r="2.1"/></symbol>
+<symbol viewBox="0 0 52 46" id="building"><path d="M3 41h46M6 41V21h13v20M19 21V8h17v33m0-21 10-5v26M24 14h7m-7 6h7m-7 6h7M11 26h3m-3 5h3m10 10v-9h7v9"/></symbol>
+<symbol viewBox="0 0 52 46" id="coaster"><path d="M3 34c13 0 17-27 30-27 8 0 11 17 16 17M3 38c14 0 19-27 30-27 8 0 10 17 16 17M15 33v8m8-19v19m10-30v30m9-21v21M23 21l10 18m0-26L23 39"/></symbol>
+<symbol id="clockback" viewBox="0 0 24 24"><path d="M3 4v5h5m-5 0a9 9 0 1 1 .6 8M12 7v5l4 2"/></symbol>
+<symbol id="map-fold" viewBox="0 0 24 24"><path d="M3 6 9 3l6 3 6-3v15l-6 3-6-3-6 3ZM9 3v15M15 6v15"/></symbol>
+<symbol id="camera" viewBox="0 0 52 46"><path d="M5 13h11l3-6h14l3 6h11v26H5z"/><circle cx="26" cy="25" r="9"/><path d="M39 18h3"/></symbol>
+<symbol id="cup" viewBox="0 0 52 46"><path d="M8 15h31v6a15 15 0 0 1-31 0zM39 16h3a6 6 0 0 1-3 12h-2M4 41h41M16 10q-3-3 0-6M25 10q-3-3 0-6M33 10q-3-3 0-6"/></symbol>
+<symbol id="shop" viewBox="0 0 52 46"><path d="M9 14h34l2 27H7zM19 20v-9a7 7 0 1 1 14 0v9"/></symbol>
+</defs></svg>
+<header><div class="brand"><span id="logo"></span>上海出门签</div>
+<nav aria-label="切换地点">
+  <button id="previous" aria-keyshortcuts="ArrowUp"><svg aria-hidden="true"><use href="#arrow"/></svg>上一站</button>
+  <button id="directory" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#book"/></svg>地点目录</button>
+  <button id="next" aria-keyshortcuts="ArrowDown">下一站<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+</nav>
+<div class="tools"><button id="history" aria-label="浏览历史" title="浏览历史"><svg><use href="#clockback"/></svg></button><button id="mode"></button><button id="saved"><svg><use href="#star"/></svg>想去清单</button><button id="mine" aria-label="我的"><svg><use href="#map-fold"/></svg><span>我的</span></button></div></header>
+<main><div class="story">
+  <section class="heading">
+    <div class="finial" aria-hidden="true"></div>
+    <h1 tabindex="-1" aria-live="polite"></h1><div class="latin" lang="en"></div>
+    <p class="why" id="why"></p>
+  </section>
+  <section class="experiences" aria-label="选一幕看实拍"></section>
+  <div class="info"></div>
+  <div class="actions"><button class="plan" id="plan"><svg><use href="#go"/></svg>怎么去</button><button class="like" id="like"></button></div>
+  <figure>
+    <button id="photo" class="picture" aria-label="放大当前照片" aria-describedby="controls" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown"></button>
+    <figcaption><span class="index"></span><div class="caption" aria-live="polite"></div>
+      <div class="turn"><button aria-label="上一张照片"><svg><use href="#arrow"/></svg></button><button aria-label="下一张照片"><svg><use href="#arrow"/></svg></button></div>
+    </figcaption>
+    <div class="guide" id="controls">
+      <span><svg aria-hidden="true"><use href="#both"/></svg>左右翻照片</span>
+      <span><svg aria-hidden="true"><use href="#both"/></svg>上下换地点</span>
+    </div>
+  </figure>
+</div></main>
+<footer><span id="area"></span><button id="source">历史实拍与出处</button>
+  <span class="swatches" aria-label="照片取色"></span>
+</footer>
+<dialog aria-labelledby="sheet-title">
+  <button type="button" class="exit" aria-label="关闭" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div id="panel"></div>
+</dialog>
+</template>
+  <main id="app" tabindex="-1"></main>
+  <nav class="tabbar" aria-label="主要导航"><a href="#draw" id="tab-draw"><svg class="icon"><use href="#i-draw"/></svg><span>抽签</span></a><a href="#mine" id="tab-mine"><svg class="icon"><use href="#i-mine"/></svg><span>我的</span></a></nav>
+  <dialog id="sheet"><div id="sheet-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="./shared/core.js"></script><script src="./shared/feed.js"></script><script src="./shared/catalog.js"></script><script src="./shared/map-data.js"></script><script src="./shared/library-data.js"></script><script src="./shared/library.js"></script><script src="library-view.js"></script><script src="directory-search.js"></script><script src="qrcodegen.js"></script><script src="itinerary.js"></script><script src="journal-review.js"></script><script src="swipe-feed.js"></script><script src="roam.js"></script><script src="app.js"></script>
+  <script>
+    if (location.protocol !== 'file:' && 'serviceWorker' in navigator && !location.pathname.startsWith('/preview/')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => console.warn('离线缓存不可用'));
+    }
+  </script>
+</body>
+</html>

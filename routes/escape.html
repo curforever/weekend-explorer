@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="筛选周边城市的当日玩法、人均预算和路线强度。" />
+  <title>周末逃离上海｜一日路线选择器</title>
+  <link rel="stylesheet" href="discovery.css" />
+  <link rel="stylesheet" href="escape.css" />
+  <link rel="stylesheet" href="journal.css" />
+<link rel="stylesheet" href="public.css">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="transfer.css">
+<script src="transfer.js"></script>
+</head>
+<body class="escape-body">
+  <main class="app-shell escape-shell">
+    <header class="app-header escape-header">
+      <a class="brand escape-brand" href="#top"><span>SH / RAIL WEEKEND</span>周末逃离上海</a>
+      <div class="header-tools">
+        <nav class="mode-switch" aria-label="旅行模式">
+          <a href="index.html">上海探索</a>
+          <a class="active" href="escape.html" aria-current="page">周末逃离</a>
+        </nav>
+        <div class="header-note"><b id="catalogCount"></b><a class="route-home" href="../index.html">← 周末探索</a></div>
+      </div>
+    </header>
+
+    <section class="filter-bar escape-filter-bar" id="top" aria-labelledby="filterTitle">
+      <div class="filter-bar-heading">
+        <div><p class="eyebrow escape-eyebrow">A DAY IN ANOTHER CITY</p><h1 id="filterTitle">这周想逃去哪？</h1></div>
+        <button class="reset-button" id="resetButton" type="button">恢复默认</button>
+      </div>
+      <p class="filter-intro">先选一件想做的事，再看哪座城合适。</p>
+      <div class="escape-mode-context" aria-label="跨城模式说明">
+        <div><small>ESCAPE MODE</small><strong>一天，两种节奏</strong></div>
+        <ol><li>挑主题</li><li>选强度</li><li>看预算</li><li>留足迹</li></ol>
+        <p>人均预算包括餐饮、活动与杂费。交通和住宿另计。</p>
+      </div>
+      <div class="filters escape-filters">
+        <fieldset>
+          <legend>天气</legend>
+          <div class="choice-group escape-choice" data-filter="weather">
+            <button class="active" data-value="sunCloud" type="button">晴天 / 多云</button>
+            <button data-value="rainWind" type="button">雨天 / 大风</button>
+          </div>
+        </fieldset>
+
+
+
+
+
+
+
+
+
+
+
+        <label>人均游玩预算
+          <select id="budgetSelect">
+            <option value="unlimited" selected>不限</option><option value="200">¥200 内</option><option value="300">¥300 内</option><option value="400">¥400 内</option><option value="500">¥500 内</option><option value="600">¥600 内</option><option value="800">¥800 内</option>
+          </select>
+        </label>
+        <label>最想做什么
+          <select id="themeSelect">
+            <option value="food" selected>美食探店</option><option value="photo">摄影出片</option><option value="citywalk">Citywalk</option><option value="nature">自然公园</option><option value="history">历史展馆</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>当天强度</legend>
+          <div class="choice-group escape-choice" data-filter="intensity">
+            <button class="active" data-value="easy" type="button">轻松版</button>
+            <button data-value="full" type="button">充实版</button>
+          </div>
+        </fieldset>
+        <label>同行人数
+          <select id="peopleSelect"><option value="1" selected>1 人</option><option value="2">2 人</option><option value="3">3 人</option><option value="4">4 人</option><option value="5">5 人</option></select>
+        </label>
+      </div>
+      <p class="filter-status" id="filterStatus" role="status"></p>
+    </section>
+    <section class="journal-summary-bar" id="journalSummary" aria-label="我的旅行足迹">
+      <div class="journal-summary-stats">
+        <small>MY WEEKEND FOOTPRINT</small>
+        <b>我的足迹正在载入</b>
+        <span>去过与简评只保存在你的浏览器中</span>
+      </div>
+      <div class="journal-summary-actions">
+          <button type="button" data-route-backup>备份与恢复</button>
+      </div>
+      <p class="journal-save-status" id="journalStatus" role="status" aria-live="polite"></p>
+    </section>
+    <section class="discover-section escape-results" aria-labelledby="resultTitle">
+      <div class="section-title">
+        <div><p class="eyebrow escape-eyebrow">RANKED FOR THIS WEEKEND</p><h2 id="resultTitle">今天适合出发的城市</h2></div>
+        <p id="resultCount"></p>
+      </div>
+      <p class="ranking-note">按预算区间的上限筛选。公开评分来自各城的一个代表景点，详情中可查看出处。</p>
+      <div class="escape-list" id="cityList"></div>
+      <div class="empty-state" id="emptyState" hidden></div>
+    </section>
+
+    <footer class="site-footer escape-footer">
+      <b>信息口径</b>
+      <p>10 座城市各含轻松、充实两条线路。费用和评分为收录时的参考值，请在出门前核实票价、预约、天气与开放时间。</p>
+    </footer>
+  </main>
+  <script src="catalog.js"></script>
+  <script src="escape-data.js"></script>
+  <script src="journey-journal.js"></script>
+  <script src="backup.js"></script>
+  <script src="escape-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>周末探索 · curforever</title><meta name="description" content="在上海逛半天，或去一座周边城市走走。">
+<style>
+:root{color-scheme:light dark;--ink:#2f1d2a;--sub:#6c5462;--paper:#fcf9f4;--line:#dacbd0;--berry:#822c50;--green:#344d48;--tag:#f3e8e8;--card:#f4dadd;--fg:#37182f;--action:#491e3b;--label:#fff9ef;--hint:#69344b}
+@media(prefers-color-scheme:dark){:root{--ink:#fcf2ea;--sub:#d8c5ce;--line:#533e4a;--paper:#211820;--berry:#fca8bf;--tag:#3a2734;--card:#432239;--fg:#ffefec;--action:#ffc4d2;--label:#421933;--hint:#ffcbcc}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--berry);outline-offset:6px}
+.shell{width:min(1112px,90%);margin:auto}header,footer,.bar,.title,.item,.brand,.go{display:flex;align-items:center}
+header,.title,footer{justify-content:space-between}header{padding:24px 0 21px;border-bottom:1px solid var(--line)}
+.brand{font:650 22px/1.2 "Segoe UI",system-ui;letter-spacing:-1px;gap:11px}.brand svg{color:var(--ink);border-radius:9px}
+.bar{gap:8px;font-size:14px;font-weight:600}.bar:hover,footer a:hover{color:var(--berry);text-decoration:underline;text-underline-offset:4px}.arrow{flex:none;width:24px;height:24px}
+.title{align-items:baseline;gap:15px;margin:clamp(22px,3.4vw,48px) 0 25px}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,4.1vw,54px);letter-spacing:-.055em;line-height:1.25;font-weight:750}
+.title p{color:var(--sub);font-size:16px;text-wrap:pretty}
+.lead{display:grid;grid-template-columns:44fr 56fr;align-items:stretch;border-radius:22px;overflow:hidden;color:var(--fg);background:var(--card)}
+.copy{padding:clamp(24px,3.55vw,48px);align-self:center;position:relative;z-index:1}.eyebrow{font-size:13px;letter-spacing:.09em;color:var(--hint);font-weight:650;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:'';height:2px;width:32px;background:currentColor}
+h2{font-size:clamp(30px,3.5vw,46px);line-height:1.26;margin:12px 0 11px;letter-spacing:-.035em}.copy p{max-width:22em;line-height:1.85;color:var(--hint);text-wrap:pretty}
+.go{width:fit-content;margin-top:26px;padding:12px 21px;background:var(--action);color:var(--label);border-radius:9px;gap:16px;font-weight:650}
+.go .arrow{width:20px}.illustration{position:relative;min-width:0;background:#f8caba;overflow:hidden}
+.illustration svg{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.illustration:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--card) 0%,transparent 20%);pointer-events:none}
+.more{display:grid;grid-auto-columns:1fr;grid-auto-flow:column;gap:44px;margin:22px 0 10px}
+.item{padding:22px 6px;gap:20px;border-top:1px solid var(--line)}.thumb{display:grid;place-items:center;flex:none;width:78px;aspect-ratio:1;border-radius:14px;background:var(--tag)}.thumb svg{width:70%}
+.item h2{font-size:23px;margin:0 0 6px;letter-spacing:-.02em}.item p{font-size:15px;color:var(--sub);text-wrap:pretty}.item .arrow{margin-left:auto;color:var(--berry);width:26px}
+.item:hover h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;color:var(--berry)}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;gap:14px;margin-top:10px;padding:20px 0 34px}
+@media(prefers-reduced-motion:no-preference){.arrow{transition:transform .2s ease}.lead:hover .arrow,.item:hover .arrow{transform:translateX(4px)}}
+@media(max-width:930px){.more{gap:24px}.thumb{width:64px}.item{gap:14px}.item h2{font-size:20px}.title{align-items:start;flex-direction:column;gap:6px}.copy{padding:25px 8px 25px 27px}}
+@media(max-width:720px){header{padding:18px 0 16px}.brand{font-size:20px}.brand svg{width:30px;height:30px}.title{margin:26px 0 18px}.title p{font-size:14px}.lead{display:flex;flex-direction:column-reverse;border-radius:17px}.copy{padding:14px 23px 23px}.illustration{height:clamp(164px,50vw,272px)}.illustration:after{background:linear-gradient(0deg,var(--card),transparent 12%)}.eyebrow{font-size:12px}.copy h2{margin:6px 0}.copy p{font-size:15px;max-width:none;line-height:1.7}.go{margin-top:17px;padding:10px 18px;font-size:15px}.more{grid-auto-flow:row;margin-top:20px;gap:0}.item{padding:21px 0;gap:13px}.item p{font-size:14px}.item h2{font-size:19px}.thumb{width:58px;border-radius:12px}.item .arrow{width:21px}footer{margin-top:0;align-items:start}footer a{white-space:nowrap}}
+@media(max-width:356px){.thumb{width:44px}.item{gap:10px}.item h2{font-size:17px}.bar{font-size:13px}.brand{font-size:18px;gap:7px}.copy{padding:13px 16px 18px}}
+</style></head>
+<body><div class="shell"><header><div class="brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M1 1h38v38H1z" rx="10"/><g stroke="var(--paper)" fill="none" stroke-width="3.6" stroke-linejoin="round"><path d="M22 11a10 10 0 1 0 0 18M31 10h-2q-6 0-6 6v14m-6-11h14"/></g></svg>curforever</div><a class="bar" href="../web-lab/index.html">← 网页实验室</a></header>
+<main><div class="title"><h1>周末探索</h1><p>在上海逛半天，或去一座周边城市走走。</p></div>
+<a class="lead" href="./shanghai/index.html"><div class="copy"><div class="eyebrow">周末探索 · 上海</div>
+<h2>上海出门签</h2><p>从 100 个精选地点里抽一站。看实拍，查玩法和预算，把想去的地方收进清单。</p><span class="go">抽一张出门签 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+<div class="illustration" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 414" fill="none" aria-hidden="true">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2=".25" y2=".94"><stop stop-color="#f5dcdf"/><stop offset=".83" stop-color="#f8caba"/><stop offset="1" stop-color="#ffc9a7"/></linearGradient>
+ <linearGradient id="water" x1=".5" y1="0" x2=".5" y2="1"><stop stop-color="#ffddbf"/><stop offset="1" stop-color="#d291a6"/></linearGradient>
+ <pattern id="panes" width="9" height="10" patternUnits="userSpaceOnUse"><rect width="4" height="6" fill="#f8b3ad" opacity=".76"/></pattern>
+ <pattern id="ribs" width="5" height="4" patternUnits="userSpaceOnUse"><path d="M1 0v5" stroke="#ef9b9e" stroke-width=".9"/></pattern>
+ <pattern id="spots" width="5.25" height="5.25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b86780" opacity=".38"/></pattern>
+ <g id="roof" fill="#7a3b5e"><path d="M0 0v-52l7-10h34l7 10V0z"/><path fill="#f0a19c" d="M-2-53h52v4H-2zM-1-35h50v2H-1z"/><path fill="url(#panes)" d="M3-46h42v11H3zM3-29h42V0H3z"/></g>
+ <g id="gull" stroke="#693650" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0Q10-3 17 4Q19-4 30-6"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h700v414H0z"/>
+<circle cx="390" cy="174" r="114" fill="#fff0cb"/>
+<circle cx="390" cy="174" r="126" stroke="#fff4dd" stroke-width=".8"/>
+<path fill="url(#spots)" d="M505 0h195v159H505zM0 199h246V308H0z"/>
+<g stroke="#fff3df" stroke-width="3.2" stroke-linecap="round" opacity=".84">
+ <path d="M11 154h110m11 0h47M56 146h83m133-32h62m-101 0h20M425 79h52m-15 9h74m14 0h32M386 186h59m212 0h46M304 142h56"/>
+</g>
+<use href="#gull" transform="translate(307 69) rotate(-8) scale(.86)"/><use href="#gull" transform="translate(274 91) rotate(-4) scale(.53)"/><use href="#gull" transform="translate(355 87) rotate(-5) scale(.48)"/>
+<g fill="#d28292">
+ <path d="M0 293v-58h12v-12h28v18h12v-17h15v-24h19v48h28v-21h14v-21h44v-26h17v64h42v-47h14v-22h16v64h37v-66h22v65h16v-26h9v-8h24v44h18v-30h23v-30h27v49h15v-18h23v-37h45v37h36v-13h40v-16h29v32h20v-8h56v87Z"/>
+ <path d="M358 216v-34h5l3-14 3 14h8v36m-225 0v-44h9v-25h4v25h5v44"/>
+</g>
+<!-- Three towers at the bend in the river -->
+<path d="M563 283c10-53-1-119 18-181 4-14 7-30 8-49l40 11c-7 66 17 103 13 219Z" fill="#6a3157"/>
+<path d="M580 279c35-85-17-153 11-223l22 6c-23 86 14 141 3 218Z" fill="#ab597a"/>
+<path d="M568 269c55-50 63-138 44-205M570 273c40-72-5-106 21-215" stroke="#ec9ca7" stroke-width="2.8"/>
+<path d="M590 54q22-4 39 10l-2 6-38-11Z" fill="#f9b6a9"/>
+<path fill="url(#ribs)" opacity=".5" d="M601 278c11-64-2-145 19-199 6 62 17 91 18 199Z"/>
+<path fill="#804065" fill-rule="evenodd" d="M437 280l23-182h52l10 182Zm31-166-3 24h35v-24Z"/>
+<path fill="#b55e7f" d="m512 98 11 5 14 177h-15zM460 98h52l11 5h-65Z"/>
+<path d="M465 147h36l4 124h-54z" fill="url(#ribs)"/>
+<path fill="#5d2c50" d="M491 283v-94h5v-13h6v-16h4v-10h6v-12h4l5-29 4 29h4v12h5v10h5v16h7v13h6v94Z"/>
+<path d="M501 188h42m-38-11h34m-29-11h24m-19-12h15m-8 35v92" stroke="#e89399" stroke-width="2.1"/>
+<path d="M498 196h46v82h-46z" fill="url(#panes)" opacity=".55"/>
+<!-- The Pearl tower -->
+<path d="M219 26v118m-4-88h8m-10 24h12" stroke="#622747" stroke-width="3"/>
+<path d="M207 148h23v84l32 53h-14l-21-36v44h-16v-44l-22 36h-12l30-53Z" fill="#682c50"/>
+<path d="M213 146v82m12-82v82" stroke="#f0a39c" stroke-width="3"/>
+<g fill="#6d3053">
+ <circle cx="219" cy="102" r="9"/><circle cx="219" cy="145" r="22"/><circle cx="219" cy="229" r="33"/>
+ <path d="M201 121h36v5h-36zm1 43h34v4h-34zm-9 28h52v7h-52zm0 68h52v6h-52Z"/>
+</g>
+<path d="M199 140q19-4 41 0M198 148q21-4 42 0m-33-15q10-4 22 0m-39 88q27-5 58 0m-60 10q31-5 62 0m-57 10q26-4 52 0" stroke="#f99a97" stroke-width="3.5"/>
+<path fill="#8d4567" d="M0 301v-46h102v31h211v-40h23v-14h27v37h18v-36h30v-19h33v61h125v-51h38v44h20v-69h22v-26h25v78h26v53Z"/>
+<g stroke="#562649" stroke-width="2"><path d="M42 282Q316 341 486 226m-168 69q89-17 111-78m0 0q8 32 54 39m-54-55v92"/></g>
+<path d="M0 269q151 36 427 1t300 9v28H0z" fill="#48233e"/>
+<g transform="translate(0 302)">
+ <use href="#roof" x="8"/><use href="#roof" x="53"/><use href="#roof" x="169"/><use href="#roof" x="213"/>
+ <path fill="#5b284b" d="M96 0v-62h6v-13h13v-19h2v-8l12-17 12 17v8h2v19h13v13h5V0Z"/>
+ <path fill="url(#panes)" d="M101-60h55v60h-55Z"/>
+ <circle cx="129" cy="-86" r="9" fill="#ffcf9f"/>
+ <path d="M129-93v7l6 4" stroke="#733555" stroke-width="2"/>
+ <path fill="#562746" d="M260 0v-34h22c8-27 46-27 54 0h25V0Z"/>
+</g>
+<path d="M0 299h700v115H0Z" fill="url(#water)"/>
+<path fill="#fff1ce" opacity=".86" d="M293 304h159l-44 6h-77Zm36 11h128l-51 6h-61Zm40 11h77l-16 5h-30Zm-14 13h71l-17 7h-42Zm-9 13h75l-36 4h-24Z"/>
+<g stroke="#9e4e6c" stroke-width="2.6" stroke-linecap="round" opacity=".8">
+ <path d="M-3 311h98m12 0h100m14 0h72M25 320h71m85 0h66m24 0h49m185 0h98m18 0h113M-8 334h120m21 0h52m39 0h53m178 0h80m12 0h41m25 0h109M-2 356h143m23 0h85m190 0h103m16 0h68m30 0h72M-8 381h74m59 0h128m31 0h77m89 0h136m36 0h81M74 397h93m25 0h77m200 0h59m52 0h122"/>
+</g>
+<g transform="translate(237 314)">
+ <path d="M30 35h123v12H30zm24-14h76v16H54zm28-8h36v8H82z" fill="#fff2d8"/>
+ <path d="M3 48h169l-24 13H28Z" fill="#51213f"/>
+ <path d="M27 34h130M51 20h84M88 14V0m-51 42h106m-79-14h60" stroke="#5d284a" stroke-width="4"/>
+ <path d="M88 0h17l-6 5 6 5H88Z" fill="#b74460"/>
+ <path d="M-26 61h178m-194 6H97m-41 7h90" stroke="#ffe5c6" stroke-width="2.7" stroke-linecap="round"/>
+</g>
+<path d="M535 371h59l-12 6h-39zM552 369v-11h21v11Z" fill="#6e3e61"/>
+</svg>
+</div></a>
+<div class="more"><a class="item" href="./routes/index.html"><span class="thumb"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m7 15 15-6 19 7 16-7v39l-16 7-19-7-15 7Z" fill="#fce9d1" stroke="#632649" stroke-width="2.5" stroke-linejoin="round"/><path d="M22 10v37m19-30v37" stroke="#a85e74" stroke-width="2"/><path d="M8 44q13-19 21-16t12 1" stroke="#833352" stroke-width="2" fill="none" stroke-dasharray="4 3"/><path d="M41 14c-6 0-10 4-10 10 0 7 10 17 10 17s10-10 10-17c0-6-4-10-10-10Z" fill="#ab3d5c"/><circle cx="41" cy="24" r="4" fill="#fff7e6"/></svg></span><div><h2>旅行路线选择器</h2><p>按玩法和预算，挑选上海市内或周边 10 座城市的路线。</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></main>
+<footer><span>开放安排、票价与预约要求请在出发前核实。</span><a href="../web-lab/index.html">网页实验室 ↗</a></footer></div></body></html>
